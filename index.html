@@ -579,7 +579,8 @@ var sub='Portfolio enquiry from '+n,body=m+'\n\nRegards,\n'+n;
 var mt='mailto:'+EM+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
 var o='https://outlook.live.com/mail/0/deeplink/compose?to='+EM+'&subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
 var g='https://mail.google.com/mail/?view=cm&fs=1&to='+EM+'&su='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
-try{window.open(g,'_blank','noopener')}catch(x){}
+var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(matchMedia('(pointer:coarse)').matches&&innerWidth<900);
+if(mob){try{location.href=mt}catch(x){}}else{try{window.open(g,'_blank','noopener')}catch(x){}}
 st.innerHTML='A Gmail tab should have opened with your message drafted to Manas. If it shows an error or nothing opened, <button type="button" id="cpm">copy the message</button> and email it to shelarmanas1608@gmail.com, or try <a href="'+g+'" target="_blank" rel="noopener">Gmail</a> or <a href="'+o+'" target="_blank" rel="noopener">Outlook</a>.';
 d.getElementById('cpm').addEventListener('click',function(){copy('To: '+EM+'\nSubject: '+sub+'\n\n'+body,this)});
 });

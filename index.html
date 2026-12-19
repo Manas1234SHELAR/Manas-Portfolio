@@ -10,7 +10,7 @@
 :root{--bg:#e9dec9;--surface:#f5eddf;--ink:#24160d;--muted:#6a5343;--accent:#8a4a24;--accent2:#d19a5e;--line:#cdb89c;--on:#f5eddf;--deep:#2b1a10;--deepink:#f1e6d3;
 --serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0f0f;--surface:#1a1a1a;--ink:#efefec;--muted:#9d9d99;--accent:#d8d8d4;--accent2:#7d7d7a;--line:#2f2f2f;--on:#0f0f0f;--deep:#1c1c1c;--deepink:#efefec;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root:not([data-thgitteme="light"]){--bg:#0f0f0f;--surface:#1a1a1a;--ink:#efefec;--muted:#9d9d99;--accent:#d8d8d4;--accent2:#7d7d7a;--line:#2f2f2f;--on:#0f0f0f;--deep:#1c1c1c;--deepink:#efefec;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0f0f0f;--surface:#1a1a1a;--ink:#efefec;--muted:#9d9d99;--accent:#d8d8d4;--accent2:#7d7d7a;--line:#2f2f2f;--on:#0f0f0f;--deep:#1c1c1c;--deepink:#efefec;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
@@ -432,7 +432,7 @@ function lab(){btn.textContent=dark()?'☀ Cream & black':'☾ Red & black'}
 try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
 lab();
 btn.addEventListener('click',function(){var n=dark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}lab()});
-var sk=['Java','Spring Boot','React.js','JavaScript','REST APIs','MySQL','HTML5','CSS3','Bootstrap','Git','Razorpay'],h='';
+var sk=['Java','Spring Boot','React.js','JavaScript','REST APIs','Exception Handling','MySQL','PostgreSql','HTML5','CSS3','Bootstrap','Git','Github','Razorpay'],h='';
 for(var i=0;i<2;i++)sk.forEach(function(x){h+='<span>'+x+'</span>'});
 d.getElementById('track').innerHTML=h+h;
 var w=['Java developer','Full stack developer','Spring Boot and React builder'],wi=0,ci=0,del=false,el=d.getElementById('tw'),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
